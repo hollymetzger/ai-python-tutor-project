@@ -1,0 +1,5 @@
+openai>=1.40
+streamlit>=1.36
+tiktoken>=0.8
+python-dotenv>=1.0
+matplotlib>=3.7

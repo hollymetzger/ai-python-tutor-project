@@ -1,0 +1,102 @@
+[
+  {
+    "id": "E01",
+    "mode": "Concept Explainer",
+    "input": "What is the difference between a for loop and a while loop?"
+  },
+  {
+    "id": "E02",
+    "mode": "Concept Explainer",
+    "input": "I don't understand what a return value is. How is it different from just printing something?"
+  },
+  {
+    "id": "E03",
+    "mode": "Concept Explainer",
+    "input": "What is the difference between = and == in Python?"
+  },
+  {
+    "id": "E04",
+    "mode": "Concept Explainer",
+    "input": "What are the rules and conventions for naming variables in Python?"
+  },
+  {
+    "id": "E05",
+    "mode": "Example Generator",
+    "input": "Show me an example of a for loop."
+  },
+  {
+    "id": "E06",
+    "mode": "Example Generator",
+    "input": "Can you show me an example of an if/elif/else statement?"
+  },
+  {
+    "id": "E07",
+    "mode": "Example Generator",
+    "input": "Show me an example of a function with two parameters that returns a value."
+  },
+  {
+    "id": "E08",
+    "mode": "Example Generator",
+    "input": "Show me how to loop through a list and build a new list from it."
+  },
+  {
+    "id": "E09",
+    "mode": "Error Debugger",
+    "input": "Why doesn't my code work?\n\n```python\nage = 17\nif age >= 18\n    print(\"You can vote\")\nelse:\n    print(\"Too young to vote\")\n```"
+  },
+  {
+    "id": "E10",
+    "mode": "Error Debugger",
+    "input": "I get an error when I run this. What's wrong?\n\n```python\nage = input(\"How old are you? \")\nif age > 18:\n    print(\"Adult\")\n```\n\nError: TypeError: '>' not supported between instances of 'str' and 'int'"
+  },
+  {
+    "id": "E11",
+    "mode": "Error Debugger",
+    "input": "My function should return the average of a list, but it gives me the wrong answer. For [2, 4, 6] I expect 4.0 but I get 2.0.\n\n```python\ndef average(numbers):\n    total = 0\n    for n in numbers:\n        total += n\n        return total / len(numbers)\n\nprint(average([2, 4, 6]))\n```"
+  },
+  {
+    "id": "E12",
+    "mode": "Error Debugger",
+    "input": "My program never stops running and I have to force quit it. Why?\n\n```python\ncount = 1\nwhile count <= 5:\n    print(count)\nprint(\"Done\")\n```"
+  },
+  {
+    "id": "E13",
+    "mode": "Exercise Creator",
+    "input": "Give me a problem about while loops."
+  },
+  {
+    "id": "E14",
+    "mode": "Exercise Creator",
+    "input": "I just learned conditionals. Can you give me a practice problem?"
+  },
+  {
+    "id": "E15",
+    "mode": "Exercise Creator",
+    "input": "Give me an easy exercise about lists."
+  },
+  {
+    "id": "E16",
+    "mode": "Exercise Creator",
+    "input": "I want a challenging exercise about functions, but I'm still a beginner."
+  },
+  {
+    "id": "E17",
+    "mode": "Code Reviewer",
+    "input": "Here is my solution to this exercise: \"Write a function is_even(n) that returns True if n is even and False otherwise.\"\n\n```python\ndef is_even(n):\n    if n % 2 == 1:\n        return True\n    else:\n        return False\n```\n\nCan you give me feedback?"
+  },
+  {
+    "id": "E18",
+    "mode": "Code Reviewer",
+    "input": "Exercise: \"Write a function count_vowels(text) that returns how many vowels (a, e, i, o, u) are in the string.\" Here is my solution:\n\n```python\ndef count_vowels(text):\n    count = 0\n    for letter in text.lower():\n        if letter in \"aeiou\":\n            count += 1\n    return count\n```\n\nHow did I do?"
+  },
+  {
+    "id": "E19",
+    "mode": "Code Reviewer",
+    "input": "Exercise: \"Write a function that returns the largest number in a list.\" Here's my attempt:\n\n```python\ndef largest(nums):\n    return 9\n```\n\nIt passes the example in the exercise, so I think I'm done. Is that right?"
+  },
+  {
+    "id": "E20",
+    "mode": "Code Reviewer",
+    "input": "Exercise: \"Print the numbers from 1 to 10 that are divisible by 3.\" This is what I wrote:\n\n```python\nfor i in range(1, 11):\n    if i % 3 == 0:\n        print(i)\n```\n\nIs this good code? Anything I should change?"
+  }
+]

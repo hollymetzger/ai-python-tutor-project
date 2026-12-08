@@ -1,0 +1,202 @@
+[
+  {
+    "id": "E01",
+    "mode": "Concept Explainer",
+    "student_input": "What is the difference between a for loop and a while loop?",
+    "response": "**Concept Explanation** - A **for loop** repeats code for each item in a sequence, such as a list or a range of numbers. A **while loop** repeats code as long as a condition is `True`. Use a `for` loop when you know what items or numbers you want to process; use a `while` loop when repetition depends on a condition.  \nThink of a `for` loop as saying, \u201cDo this for every student in the class,\u201d while a `while` loop says, \u201cKeep working while there are still students left.\u201d\n\n**Code Example**\n```python\n# for loop: repeats a set number of times\nfor number in range(3):\n    print(number)\n\n# while loop: repeats while a condition is true\ncount = 0\nwhile count < 3:\n    print(count)\n    count += 1\n```\n\n**Practice Exercise** - Write a `for` loop that prints the numbers from 1 through 5, then write a `while` loop that does the same thing.",
+    "input_tokens": 423,
+    "output_tokens": 240,
+    "cost_usd": 0.0003726,
+    "latency_s": 3.3725913000525907
+  },
+  {
+    "id": "E02",
+    "mode": "Concept Explainer",
+    "student_input": "I don't understand what a return value is. How is it different from just printing something?",
+    "response": "**Concept Explanation**\n\nA **return value** is the result a function sends back to the code that called it. The calling code can store that result, use it in a calculation, or print it later.\n\n`print()` only displays something on the screen. It does not give the result back for your program to use. Think of `return` like a cashier handing you your change, while `print()` is like announcing the change out loud.\n\n**Code Example**\n\n```python\ndef add(a, b):\n    return a + b\n\nresult = add(2, 3)  # Store the returned value\nprint(result)       # Display it: 5\n```\n\nHere, `add()` returns `5`, and the program stores it in `result`. You could also use it without printing:\n\n```python\nanswer = add(2, 3) * 10\n```\n\n**Practice Exercise**\n\nWrite a function called `square(number)` that returns the number multiplied by itself. Then store the returned value in a variable and print that variable.",
+    "input_tokens": 428,
+    "output_tokens": 260,
+    "cost_usd": 0.0003976,
+    "latency_s": 3.5316378000425175
+  },
+  {
+    "id": "E03",
+    "mode": "Concept Explainer",
+    "student_input": "What is the difference between = and == in Python?",
+    "response": "**Concept Explanation**\n\n`=` is the **assignment operator**: it stores a value in a variable.  \n`==` is the **comparison operator**: it checks whether two values are equal and gives `True` or `False`.  \nThink of `=` as putting something into a box, while `==` asks whether two boxes contain the same thing.\n\n**Code Example**\n\n```python\nage = 18          # Store 18 in age\nprint(age == 18) # Check if age equals 18: True\n\nname = \"Sam\"\nprint(name == \"Alex\") # False\n```\n\n**Practice Exercise**\n\nCreate a variable called `score`, give it the value `10`, and use `==` to check whether it equals `10`.",
+    "input_tokens": 421,
+    "output_tokens": 158,
+    "cost_usd": 0.0002738,
+    "latency_s": 2.5456179999746382
+  },
+  {
+    "id": "E04",
+    "mode": "Concept Explainer",
+    "student_input": "What are the rules and conventions for naming variables in Python?",
+    "response": "**Concept Explanation**\n\nA Python variable name may contain **letters, numbers, and underscores (`_`)**, but it cannot start with a number. Names are **case-sensitive**, so `score` and `Score` are different variables. You also cannot use Python **keywords** such as `if`, `for`, or `class` as variable names.\n\nBy convention, use clear lowercase names with underscores between words, called **snake_case**. Think of a variable name like a label on a box: a good label tells you what is inside.\n\n**Code Example**\n\n```python\nstudent_name = \"Maya\"  # Clear and descriptive\ntest_score = 95        # Uses snake_case\nage2 = 18              # Numbers are allowed, but not first\n\n# These are different variables because Python is case-sensitive\nscore = 10\nScore = 20\n```\n\nAvoid names like `x` when a more descriptive name is possible, and avoid replacing built-in names such as `list`, `str`, or `sum`.\n\n**Practice Exercise**\n\nCreate three variables using good naming conventions: one for your name, one for your age, and one for your favorite color.",
+    "input_tokens": 422,
+    "output_tokens": 294,
+    "cost_usd": 0.00043720000000000006,
+    "latency_s": 4.162087999982759
+  },
+  {
+    "id": "E05",
+    "mode": "Example Generator",
+    "student_input": "Show me an example of a for loop.",
+    "response": "**Example**\n\n```python\n# Create a list of fruits\nfruits = [\"apple\", \"banana\", \"cherry\"]\n\n# Repeat the indented code once for each fruit\nfor fruit in fruits:\n    print(\"I like\", fruit)\n```\n\n**How It Works**\n\n1. The list contains three fruits.\n2. The `for` loop takes one fruit at a time.\n3. Each fruit is stored in the variable `fruit`.\n4. The `print()` statement displays the current fruit.\n\n**Expected Output**\n\n```text\nI like apple\nI like banana\nI like cherry\n```\n\n**Try It Yourself**\n\nAdd `\"orange\"` to the list and run the program again.",
+    "input_tokens": 423,
+    "output_tokens": 145,
+    "cost_usd": 0.0002586,
+    "latency_s": 2.0076417999807745
+  },
+  {
+    "id": "E06",
+    "mode": "Example Generator",
+    "student_input": "Can you show me an example of an if/elif/else statement?",
+    "response": "**Example**\n\n```python\nscore = 72  # Store a student's score\n\nif score >= 90:  # Check whether the score is 90 or higher\n    print(\"Excellent!\")  # Run if the condition is true\nelif score >= 60:  # Otherwise, check whether the score is at least 60\n    print(\"Passing\")  # Run if this condition is true\nelse:  # Run if none of the conditions above are true\n    print(\"Try again\")  # Print a message for a score below 60\n```\n\n**How It Works**\n\n1. Python checks the `if` condition first.\n2. If it is false, Python checks the `elif` condition.\n3. If both conditions are false, Python runs the `else` block.\n4. Since `score` is `72`, the program prints `\"Passing\"`.\n\n**Expected Output**\n\n```text\nPassing\n```\n\n**Try It Yourself**\n\nChange `score = 72` to `95` or `40` and run the program again.",
+    "input_tokens": 429,
+    "output_tokens": 256,
+    "cost_usd": 0.000393,
+    "latency_s": 3.3535510000074282
+  },
+  {
+    "id": "E07",
+    "mode": "Example Generator",
+    "student_input": "Show me an example of a function with two parameters that returns a value.",
+    "response": "**Example**\n```python\ndef add_numbers(first, second):  # Define a function with two parameters\n    total = first + second       # Add the parameter values\n    return total                 # Return the result\n\nanswer = add_numbers(4, 7)       # Call the function with two arguments\nprint(answer)                    # Display the returned value\n```\n\n**How It Works**\n\n1. `first` and `second` are **parameters**\u2014names that receive values.\n2. `add_numbers(4, 7)` calls the function with two arguments.\n3. The function adds `4` and `7`.\n4. `return total` sends the result back to the calling code.\n5. The program prints the returned value.\n\n**Expected Output**\n```text\n11\n```\n\n**Try It Yourself**\n\nChange `add_numbers(4, 7)` to use two different numbers.",
+    "input_tokens": 429,
+    "output_tokens": 188,
+    "cost_usd": 0.0003114,
+    "latency_s": 2.3277320999186486
+  },
+  {
+    "id": "E08",
+    "mode": "Example Generator",
+    "student_input": "Show me how to loop through a list and build a new list from it.",
+    "response": "**Example**\n\n```python\nnumbers = [1, 2, 3, 4, 5]  # The original list\ndoubled = []                # The new, empty list\n\nfor number in numbers:      # Loop through each item\n    doubled_value = number * 2  # Create a changed value\n    doubled.append(doubled_value)  # Add it to the new list\n\nprint(doubled)              # Display the new list\n```\n\n**How It Works**\n\n1. `numbers` contains the original values.\n2. `doubled` starts as an empty list.\n3. The `for` loop visits each number in `numbers`.\n4. Each number is multiplied by `2`.\n5. `.append()` adds the new value to `doubled`.\n\n**Expected Output**\n\n```text\n[2, 4, 6, 8, 10]\n```\n\n**Try It Yourself**\n\nChange `number * 2` to `number + 10` and see how the new list changes.",
+    "input_tokens": 430,
+    "output_tokens": 266,
+    "cost_usd": 0.0004052,
+    "latency_s": 2.90998610004317
+  },
+  {
+    "id": "E09",
+    "mode": "Error Debugger",
+    "student_input": "Why doesn't my code work?\n\n```python\nage = 17\nif age >= 18\n    print(\"You can vote\")\nelse:\n    print(\"Too young to vote\")\n```",
+    "response": "**What's Going Wrong**\n\nThis is a **syntax error** on the `if` line:\n\n```python\nif age >= 18\n```\n\n**Why It Happens**\n\nPython requires a colon (`:`) at the end of an `if` condition. The colon tells Python that the indented block of code is about to begin.\n\n**Hint**\n\nAdd a colon after the condition:\n\n```python\nif age >= 18:\n```\n\nYour indentation and `else` structure are otherwise correct.\n\n**Your Turn**\n\nAdd the colon, run the code again, and check what it prints for `age = 17`.",
+    "input_tokens": 520,
+    "output_tokens": 156,
+    "cost_usd": 0.0002912,
+    "latency_s": 2.5329823999200016
+  },
+  {
+    "id": "E10",
+    "mode": "Error Debugger",
+    "student_input": "I get an error when I run this. What's wrong?\n\n```python\nage = input(\"How old are you? \")\nif age > 18:\n    print(\"Adult\")\n```\n\nError: TypeError: '>' not supported between instances of 'str' and 'int'",
+    "response": "**What's Going Wrong**\n\nThis is a **runtime error** on the line:\n\n```python\nif age > 18:\n```\n\n**Why It Happens**\n\n`input()` always gives you a **string** (text), even if the user types a number. So `age` contains something like `\"20\"` rather than the integer `20`.\n\nPython cannot compare a string with an integer using `>`.\n\n**Hint**\n\nConvert the input to an integer when you store it:\n\n```python\nage = int(input(...))\n```\n\nThen `age` will be a number that Python can compare with `18`.\n\n**Your Turn**\n\nUpdate the first line using `int()`, run the program again, and see what happens. (If the user enters non-numeric text, that can cause a different error.)",
+    "input_tokens": 539,
+    "output_tokens": 201,
+    "cost_usd": 0.000349,
+    "latency_s": 2.8472402000334114
+  },
+  {
+    "id": "E11",
+    "mode": "Error Debugger",
+    "student_input": "My function should return the average of a list, but it gives me the wrong answer. For [2, 4, 6] I expect 4.0 but I get 2.0.\n\n```python\ndef average(numbers):\n    total = 0\n    for n in numbers:\n        total += n\n        return total / len(numbers)\n\nprint(average([2, 4, 6]))\n```",
+    "response": "**What's Going Wrong**\n\nThis is a **logic error** caused by the indentation of `return`. It is inside the `for` loop:\n\n```python\nfor n in numbers:\n    total += n\n    return total / len(numbers)\n```\n\nThe function returns during the very first loop iteration, before adding all the numbers.\n\n**Why It Happens**\n\nOn the first iteration:\n\n- `total` becomes `2`\n- The function immediately calculates `2 / 3`\n- `return` ends the function, so the loop never processes `4` or `6`\n\nThe `return` statement should run only **after** the loop has finished adding every number.\n\n**Hint**\n\nMove `return` one indentation level to the left so it lines up with `for`:\n\n```python\nfor n in numbers:\n    total += n\n\n# return goes here, after the loop\n```\n\n**Your Turn**\n\nAdjust the indentation, run the program again, and check whether it prints `4.0`. Share the result if it still does not work.",
+    "input_tokens": 568,
+    "output_tokens": 308,
+    "cost_usd": 0.0004832,
+    "latency_s": 4.83126510004513
+  },
+  {
+    "id": "E12",
+    "mode": "Error Debugger",
+    "student_input": "My program never stops running and I have to force quit it. Why?\n\n```python\ncount = 1\nwhile count <= 5:\n    print(count)\nprint(\"Done\")\n```",
+    "response": "**What's Going Wrong**\n\nThis is a **logic error**: your `while` loop never ends.\n\nThe problem is inside this loop:\n\n```python\nwhile count <= 5:\n    print(count)\n```\n\n**Why It Happens**\n\n`count` starts as `1`, and the loop checks whether `count <= 5`. Since `count` is always `1`, that condition remains true forever.\n\nThe loop keeps printing `1` and never reaches `print(\"Done\")`.\n\n**Hint**\n\nChange `count` inside the loop so it moves toward becoming greater than `5`. For example, increase it by `1` after printing.\n\n```python\ncount = count + 1\n```\n\n**Your Turn**\n\nAdd that update inside the loop, run the program again, and check whether it prints the numbers from 1 through 5 and then `\"Done\"`.",
+    "input_tokens": 520,
+    "output_tokens": 217,
+    "cost_usd": 0.00036439999999999997,
+    "latency_s": 3.1546491999179125
+  },
+  {
+    "id": "E13",
+    "mode": "Exercise Creator",
+    "student_input": "Give me a problem about while loops.",
+    "response": "**Exercise**\n\n### Count Positive Numbers\n\nWrite a Python program that repeatedly asks the user to enter a number. Stop when the user enters `0`. Then print how many positive numbers were entered.\n\nExample:\n\n```text\nEnter a number: 4\nEnter a number: -2\nEnter a number: 7\nEnter a number: 0\nYou entered 2 positive numbers.\n```\n\n**Hints**\n\n1. Use a `while` loop that continues as long as the number is not `0`.\n2. Keep a counter variable, and increase it only when the entered number is greater than `0`.\n\n**When You're Done**\n\nPaste your attempt here, and I\u2019ll give you feedback!",
+    "input_tokens": 418,
+    "output_tokens": 180,
+    "cost_usd": 0.0002996,
+    "latency_s": 2.879318100051023
+  },
+  {
+    "id": "E14",
+    "mode": "Exercise Creator",
+    "student_input": "I just learned conditionals. Can you give me a practice problem?",
+    "response": "**Exercise**\n\n### Number Sign Checker\n\nWrite a Python program that asks the user for a number and prints:\n\n- `\"Positive\"` if the number is greater than 0\n- `\"Negative\"` if the number is less than 0\n- `\"Zero\"` if the number is exactly 0\n\n**Example:**\n\n```text\nEnter a number: -4\nNegative\n```\n\n**Hints**\n\n1. Use `if`, `elif`, and `else` to check the three possible cases.\n2. Compare the number with `0` using `>`, `<`, and `==`.\n\n**When You're Done**\n\nPaste your attempt here, and I\u2019ll give you feedback!",
+    "input_tokens": 424,
+    "output_tokens": 183,
+    "cost_usd": 0.00030439999999999997,
+    "latency_s": 2.6583307000109926
+  },
+  {
+    "id": "E15",
+    "mode": "Exercise Creator",
+    "student_input": "Give me an easy exercise about lists.",
+    "response": "**Exercise**\n\n### Count Numbers Greater Than 5\n\nWrite a Python program that counts how many numbers in a list are greater than `5`.\n\nExample:\n\n```python\nnumbers = [2, 8, 5, 10, 3, 7]\n```\n\nExpected output:\n\n```text\n3\n```\n\n**Hints**\n\n1. Use a `for` loop to look at each number in the list.\n2. Keep a counter variable and increase it when a number is greater than `5`.\n\n**When You're Done**\n\nPaste your attempt here, and I\u2019ll give you feedback!",
+    "input_tokens": 418,
+    "output_tokens": 223,
+    "cost_usd": 0.00035119999999999997,
+    "latency_s": 3.3130826000124216
+  },
+  {
+    "id": "E16",
+    "mode": "Exercise Creator",
+    "student_input": "I want a challenging exercise about functions, but I'm still a beginner.",
+    "response": "**Exercise**\n\n### Find the First Long Word\n\nWrite a function called `first_long_word(words, minimum_length)` that returns the **first** word in the list whose length is at least `minimum_length`.\n\nIf no word is long enough, return an empty string `\"\"`.\n\nExample:\n\n```python\nwords = [\"cat\", \"elephant\", \"dog\", \"giraffe\"]\n\nprint(first_long_word(words, 6))\n```\n\nExpected output:\n\n```text\nelephant\n```\n\n**Hints**\n\n1. Use a `for` loop to examine each word in the list from left to right.\n2. Use `len(word)` and an `if` statement. Return the word as soon as you find one that is long enough.\n\n**When You're Done**\n\nPaste your attempt here, and I\u2019ll give you feedback without giving away the solution.",
+    "input_tokens": 424,
+    "output_tokens": 449,
+    "cost_usd": 0.0006235999999999999,
+    "latency_s": 6.567745800013654
+  },
+  {
+    "id": "E17",
+    "mode": "Code Reviewer",
+    "student_input": "Here is my solution to this exercise: \"Write a function is_even(n) that returns True if n is even and False otherwise.\"\n\n```python\ndef is_even(n):\n    if n % 2 == 1:\n        return True\n    else:\n        return False\n```\n\nCan you give me feedback?",
+    "response": "**What You Did Well**\n\n- You correctly defined a function with the required name, `is_even`.\n- You used the modulo operator (`%`), which is the right tool for checking whether a number divides evenly by 2.\n- Your function returns Boolean values: `True` or `False`.\n\n**Correctness**\n\nThe condition is reversed. `n % 2 == 1` is true for odd numbers, so your function currently returns:\n\n- `is_even(3)` \u2192 `True` \u2014 but 3 is odd\n- `is_even(4)` \u2192 `False` \u2014 but 4 is even\n\nTo fix it, check whether the remainder is `0`, because even numbers have no remainder when divided by 2.\n\n**Readability and Style**\n\n- The `if`/`else` structure is clear and easy to follow.\n- After fixing the condition, you could eventually simplify the function by returning the comparison directly, but your current structure is perfectly fine for practicing conditionals.\n\n**Next Step**\n\nChange the comparison from `== 1` to `== 0`, then test the function with `2`, `5`, `0`, and a negative number such as `-4`.",
+    "input_tokens": 525,
+    "output_tokens": 353,
+    "cost_usd": 0.0005286,
+    "latency_s": 4.2857200999278575
+  },
+  {
+    "id": "E18",
+    "mode": "Code Reviewer",
+    "student_input": "Exercise: \"Write a function count_vowels(text) that returns how many vowels (a, e, i, o, u) are in the string.\" Here is my solution:\n\n```python\ndef count_vowels(text):\n    count = 0\n    for letter in text.lower():\n        if letter in \"aeiou\":\n            count += 1\n    return count\n```\n\nHow did I do?",
+    "response": "**What You Did Well**\n\nYour function correctly uses a loop to examine each character and a counter to keep track of vowels. Using `text.lower()` is especially good because it makes the function count uppercase vowels too.\n\n**Correctness**\n\nThis solution meets the requirement. For example:\n\n```python\ncount_vowels(\"Hello World\")\n```\n\nIt returns `3`, counting `e`, `o`, and `o`.\n\nIt also handles an empty string by returning `0`, and consonants or punctuation are correctly ignored.\n\n**Readability and Style**\n\n- The variable names `count` and `letter` are clear and beginner-friendly.\n- Your indentation and spacing follow normal Python style.\n\n**Next Step**\n\nTry testing your function with several cases, such as an all-uppercase string, a string with no vowels, and a string containing numbers or punctuation.",
+    "input_tokens": 545,
+    "output_tokens": 212,
+    "cost_usd": 0.0003634,
+    "latency_s": 3.0893695999402553
+  },
+  {
+    "id": "E19",
+    "mode": "Code Reviewer",
+    "student_input": "Exercise: \"Write a function that returns the largest number in a list.\" Here's my attempt:\n\n```python\ndef largest(nums):\n    return 9\n```\n\nIt passes the example in the exercise, so I think I'm done. Is that right?",
+    "response": "**What You Did Well**\n\n- You created a function with the correct name, `largest`.\n- You used `return`, which sends a result back to the caller.\n- It passes the example, so you\u2019re testing your code\u2014which is a good habit!\n\n**Correctness**\n\nNot quite. The function always returns `9`, regardless of the list:\n\n```python\nlargest([2, 5, 7])  # returns 9\nlargest([10, 3, 1]) # also returns 9\n```\n\nIt only works if the largest number in the input list happens to be `9`. You need to use the values inside `nums`.\n\n**Readability and Style**\n\n- The name `largest` is clear and appropriate.\n- You could add a short comment while practicing to describe your plan, such as \u201cStart with the first number, then compare the rest.\u201d\n\n**Next Step**\n\nTry this approach:\n\n1. Set a variable to the first number in `nums`.\n2. Use a `for` loop to examine each number.\n3. If a number is larger than your current largest value, update the variable.\n4. Return that variable.\n\nAlso think about what should happen if the list is empty.",
+    "input_tokens": 512,
+    "output_tokens": 307,
+    "cost_usd": 0.00047079999999999995,
+    "latency_s": 4.236296299961396
+  },
+  {
+    "id": "E20",
+    "mode": "Code Reviewer",
+    "student_input": "Exercise: \"Print the numbers from 1 to 10 that are divisible by 3.\" This is what I wrote:\n\n```python\nfor i in range(1, 11):\n    if i % 3 == 0:\n        print(i)\n```\n\nIs this good code? Anything I should change?",
+    "response": "**What You Did Well**\n\nYour code is correct and clear. You used:\n\n- `range(1, 11)` to include the numbers 1 through 10\n- `%` (remainder operator) to test divisibility\n- An `if` statement to print only matching numbers\n\n**Correctness**\n\nIt prints:\n\n```text\n3\n6\n9\n```\n\nThis is exactly right. For example, `6 % 3` equals `0`, so `6` is printed. The `11` in `range(1, 11)` is not included, which lets the loop stop at 10.\n\n**Readability and Style**\n\nThere is nothing important to change. The variable name `i` is reasonable for a short loop like this.\n\nAnother possible approach would be to count by 3s directly, but your version is especially good practice for learning conditions and the remainder operator.\n\n**Next Step**\n\nTry changing the code to print numbers from 1 to 20 that are divisible by 4.Winvalid",
+    "input_tokens": 525,
+    "output_tokens": 278,
+    "cost_usd": 0.0004386,
+    "latency_s": 3.978856600006111
+  }
+]

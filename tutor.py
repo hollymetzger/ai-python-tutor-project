@@ -36,8 +36,8 @@ def calculate_cost(input_tokens, output_tokens):
     return (input_tokens * INPUT_PRICE + output_tokens * OUTPUT_PRICE) / 1_000_000
 
 
-def ask(mode, user_input, history=None, specialized=True, log=True):
-    messages = build_messages(mode, user_input, history, specialized)
+def ask(mode, user_input, history=None):
+    messages = build_messages(mode, user_input, history)
 
     start = time.perf_counter()
     response = client.chat.completions.create(model=MODEL, messages=messages)
@@ -54,14 +54,13 @@ def ask(mode, user_input, history=None, specialized=True, log=True):
         "model": MODEL,
     }
 
-    if log:
-        # save the conversation so a teacher can review it later
-        os.makedirs("logs", exist_ok=True)
-        entry = {"time": datetime.now().isoformat(), "mode": mode,
-                 "student_input": user_input, "tutor_response": result["text"],
-                 "input_tokens": input_tokens, "output_tokens": output_tokens,
-                 "cost_usd": result["cost_usd"], "latency_s": latency}
-        with open(LOG_FILE, "a", encoding="utf-8") as f:
-            f.write(json.dumps(entry) + "\n")
+    # save the conversation so a teacher can review it later
+    os.makedirs("logs", exist_ok=True)
+    entry = {"time": datetime.now().isoformat(), "mode": mode,
+                "student_input": user_input, "tutor_response": result["text"],
+                "input_tokens": input_tokens, "output_tokens": output_tokens,
+                "cost_usd": result["cost_usd"], "latency_s": latency}
+    with open(LOG_FILE, "a", encoding="utf-8") as f:
+        f.write(json.dumps(entry) + "\n")
 
     return result

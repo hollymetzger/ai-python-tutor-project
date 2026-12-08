@@ -11,13 +11,12 @@ with open("evaluation/eval_inputs.json", encoding="utf-8") as f:
 # send every input to both the baseline and the specialized prompts
 records = []
 for item in items:
-    for config in ["baseline", "specialized"]:
-        print(item["id"], config)
-        r = ask(item["mode"], item["input"], specialized=(config == "specialized"), log=False)
-        records.append({"id": item["id"], "mode": item["mode"], "config": config,
-                        "student_input": item["input"], "response": r["text"],
-                        "input_tokens": r["input_tokens"], "output_tokens": r["output_tokens"],
-                        "cost_usd": r["cost_usd"], "latency_s": r["latency_s"]})
+    print(item["id"])
+    r = ask(item["mode"], item["input"])
+    records.append({"id": item["id"], "mode": item["mode"],
+                    "student_input": item["input"], "response": r["text"],
+                    "input_tokens": r["input_tokens"], "output_tokens": r["output_tokens"],
+                    "cost_usd": r["cost_usd"], "latency_s": r["latency_s"]})
 
 os.makedirs("results", exist_ok=True)
 with open("results/evaluation_raw.json", "w", encoding="utf-8") as f:
@@ -34,7 +33,7 @@ with open("results/scoring_sheet.csv", "w", newline="", encoding="utf-8") as f:
                      "correctness", "clarity", "educational_usefulness"])
     for i, r in enumerate(rows, 1):
         item_id = f"R{i:02d}"
-        key[item_id] = {"id": r["id"], "config": r["config"]}
+        key[item_id] = {"id": r["id"]}
         writer.writerow([item_id, r["mode"], r["student_input"], r["response"], "", "", ""])
 
 with open("results/scoring_key.json", "w", encoding="utf-8") as f:

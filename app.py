@@ -1,6 +1,6 @@
 import streamlit as st
 
-from detect_mode import detect_mode
+from tutor import detect_mode
 from prompts import AUTO, MODE_DESCRIPTIONS, MODES
 from tutor import MODEL, ask
 

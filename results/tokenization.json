@@ -1,0 +1,70 @@
+{
+  "model": "gpt-5.6-luna",
+  "encoding": "o200k_base",
+  "samples": {
+    "question": {
+      "text": "Explain what a Python for loop does.",
+      "token_ids": [
+        176289,
+        1412,
+        261,
+        26534,
+        395,
+        11453,
+        2226,
+        13
+      ],
+      "token_count": 8,
+      "token_pieces": [
+        "Explain",
+        " what",
+        " a",
+        " Python",
+        " for",
+        " loop",
+        " does",
+        "."
+      ]
+    },
+    "code": {
+      "text": "for i in range(5):\n    print(i)",
+      "token_ids": [
+        1938,
+        575,
+        306,
+        3352,
+        7,
+        20,
+        1883,
+        271,
+        2123,
+        3649,
+        8
+      ],
+      "token_count": 11,
+      "token_pieces": [
+        "for",
+        " i",
+        " in",
+        " range",
+        "(",
+        "5",
+        "):\n",
+        "   ",
+        " print",
+        "(i",
+        ")"
+      ]
+    }
+  },
+  "prompt_tokens": {
+    "question": 8,
+    "baseline_prompt": 7,
+    "general_prompt": 272,
+    "Concept Explainer": 400,
+    "Example Generator": 404,
+    "Error Debugger": 472,
+    "Code Reviewer": 451,
+    "Exercise Creator": 400
+  }
+}
